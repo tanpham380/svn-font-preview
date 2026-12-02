@@ -381,6 +381,7 @@
         </h1>
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
           <span class="hint">Nhấp vào chữ để gõ thử • Bấm <b>Test chi tiết</b> để mở bảng ký tự</span>
+          <button class="btn" id="openUrlBtn" type="button">+ Thử từ Link / File</button>
           <button class="btn btn-primary" id="openEmbedBtn" type="button">Nhúng &amp; Test trên Web khác</button>
         </div>
       </div>
@@ -406,6 +407,27 @@
     <div class="empty" id="emptyState" style="display:none;">Không tìm thấy font phù hợp.</div>
     <div class="pagination-bar" id="paginationBottom"></div>
   </main>
+
+  <div class="modal-backdrop" id="urlModal">
+    <div class="modal" role="dialog" aria-modal="true" style="max-width:680px;">
+      <div class="modal-header">
+        <h2 class="modal-title">Thử Font từ Link URL hoặc File (Không cần upload)</h2>
+        <button class="btn" id="urlCloseBtn" type="button">Đóng ✕</button>
+      </div>
+      <div>
+        <h3 style="margin:0 0 8px 0;font-size:15px;">Cách 1: Dán link trực tiếp file font (.ttf, .otf, .woff2) hoặc link Google Fonts</h3>
+        <div style="display:flex;gap:8px;">
+          <input id="customFontUrl" type="text" placeholder="VD: https://cdn.jsdelivr.net/.../font.woff2 hoặc https://fonts.googleapis.com/css2?family=..." />
+          <button class="btn btn-primary" id="loadUrlBtn" type="button" style="white-space:nowrap;">Thử ngay</button>
+        </div>
+        <p id="urlStatus" class="hint" style="margin:8px 0 0 0;"></p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 8px 0;font-size:15px;">Cách 2: Chọn / kéo thả file font từ máy (chạy ngay trên trình duyệt)</h3>
+        <input id="customFontFile" type="file" accept=".ttf,.otf,.woff,.woff2" style="color:var(--muted);" />
+      </div>
+    </div>
+  </div>
 
   <div class="modal-backdrop" id="embedModal">
     <div class="modal" role="dialog" aria-modal="true" style="max-width:760px;">
@@ -786,6 +808,70 @@
         currentPage = 1;
         render();
       });
+    });
+
+    // Custom URL / File modal
+    const urlModal = document.getElementById("urlModal");
+    const urlStatus = document.getElementById("urlStatus");
+    const customFontUrl = document.getElementById("customFontUrl");
+    const customFontFile = document.getElementById("customFontFile");
+
+    document.getElementById("openUrlBtn").addEventListener("click", () => {
+      urlStatus.textContent = "";
+      urlModal.classList.add("open");
+    });
+    document.getElementById("urlCloseBtn").addEventListener("click", () => urlModal.classList.remove("open"));
+    urlModal.addEventListener("click", (e) => { if (e.target === urlModal) urlModal.classList.remove("open"); });
+
+    async function previewExternalFont(name, family, downloadUrl) {
+      urlModal.classList.remove("open");
+      activeModalFont = { name, file: name, ext: "URL", sizeKb: "-" };
+      modalTitle.textContent = name;
+      modalMeta.textContent = "Font tải trực tiếp từ Link / File ngoài (không cần upload GitHub)";
+      modalDownloadBtn.href = downloadUrl;
+      modalDownloadBtn.download = name;
+      testerStage.textContent = sampleInput.value || "Hướng Nghiệp Á Âu – Khởi đầu hành trình mới";
+      testerStage.style.fontFamily = `"${family}", sans-serif`;
+      renderGlyphs(family);
+      modal.classList.add("open");
+    }
+
+    document.getElementById("loadUrlBtn").addEventListener("click", async () => {
+      const raw = customFontUrl.value.trim();
+      if (!raw) return;
+      urlStatus.textContent = "Đang tải font từ link...";
+      try {
+        if (raw.includes("fonts.googleapis.com")) {
+          const linkEl = document.createElement("link");
+          linkEl.rel = "stylesheet";
+          linkEl.href = raw;
+          document.head.appendChild(linkEl);
+          const m = raw.match(/family=([^:&]+)/);
+          const fam = m ? decodeURIComponent(m[1]).replace(/\+/g, " ") : "GoogleFont";
+          await new Promise((r) => setTimeout(r, 600));
+          await previewExternalFont(fam, fam, raw);
+        } else {
+          const fam = "CustomURL_" + Date.now();
+          const face = new FontFace(fam, `url("${raw}")`);
+          const loaded = await face.load();
+          document.fonts.add(loaded);
+          const fname = decodeURIComponent(raw.split("/").pop().split("?")[0] || "Custom Font");
+          await previewExternalFont(fname, fam, raw);
+        }
+      } catch (err) {
+        urlStatus.textContent = "Không tải được: link này không phải file font trực tiếp hoặc bị server nguồn chặn CORS.";
+      }
+    });
+
+    customFontFile.addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const objUrl = URL.createObjectURL(file);
+      const fam = "LocalFile_" + Date.now();
+      const face = new FontFace(fam, `url("${objUrl}")`);
+      const loaded = await face.load();
+      document.fonts.add(loaded);
+      await previewExternalFont(file.name, fam, objUrl);
     });
 
     // Embed modal
