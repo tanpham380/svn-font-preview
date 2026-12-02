@@ -331,7 +331,10 @@
           Thử Font SVN Tiếng Việt
           <span class="badge" id="countBadge">Đang tải...</span>
         </h1>
-        <span class="hint">Nhấp vào chữ để gõ thử trực tiếp • Bấm <b>Test chi tiết</b> để mở chế độ dafont.vn</span>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span class="hint">Nhấp vào chữ để gõ thử • Bấm <b>Test chi tiết</b> để mở bảng ký tự</span>
+          <button class="btn btn-primary" id="openEmbedBtn" type="button">Nhúng &amp; Test trên Web khác</button>
+        </div>
       </div>
       <div class="controls">
         <input id="sampleInput" type="text" value="Hướng Nghiệp Á Âu – Kỹ thuật &amp; Công nghệ 0123456789" placeholder="Nhập nội dung muốn thử đồng loạt..." />
@@ -353,6 +356,27 @@
     <div class="grid" id="fontGrid"></div>
     <div class="empty" id="emptyState" style="display:none;">Không tìm thấy font phù hợp.</div>
   </main>
+
+  <div class="modal-backdrop" id="embedModal">
+    <div class="modal" role="dialog" aria-modal="true" style="max-width:760px;">
+      <div class="modal-header">
+        <h2 class="modal-title">Nhúng 388 Font &amp; Test trên Web khác</h2>
+        <button class="btn" id="embedCloseBtn" type="button">Đóng ✕</button>
+      </div>
+      <div>
+        <h3 style="margin:0 0 8px 0;font-size:15px;">1. Test font trực tiếp trên bất kỳ trang web nào (Bookmarklet)</h3>
+        <p class="hint" style="margin:0 0 10px 0;">
+          Kéo nút màu xanh dưới đây thả lên thanh <b>Bookmark (Dấu trang)</b> của trình duyệt. Sau đó, khi đang mở bất kỳ web nào, chỉ cần bấm vào Bookmark đó để chọn và đổi sang 1 trong 388 font SVN ngay trên trang web đó:
+        </p>
+        <a id="bookmarkletLink" class="btn btn-primary" href="javascript:(function(){var s=document.createElement('script');s.src='https://tanpham380.github.io/svn-font-preview/bookmarklet.js?t='+Date.now();document.body.appendChild(s);})();">Đổi Font SVN (388)</a>
+      </div>
+      <div>
+        <h3 style="margin:0 0 8px 0;font-size:15px;">2. Nhúng vào code Website của bạn (CSS CDN miễn phí)</h3>
+        <p class="hint" style="margin:0 0 8px 0;">Dán thẻ <code>&lt;link&gt;</code> này vào trong <code>&lt;head&gt;</code> của web bạn, sau đó dùng <code>font-family: 'Tên Font', sans-serif;</code>:</p>
+        <textarea id="cdnSnippet" rows="3" readonly onclick="this.select()">&lt;link rel="stylesheet" href="https://tanpham380.github.io/svn-font-preview/fonts.css"&gt;</textarea>
+      </div>
+    </div>
+  </div>
 
   <div class="modal-backdrop" id="detailModal">
     <div class="modal" role="dialog" aria-modal="true">
@@ -613,6 +637,12 @@
         render();
       });
     });
+
+    // Embed modal
+    const embedModal = document.getElementById("embedModal");
+    document.getElementById("openEmbedBtn").addEventListener("click", () => embedModal.classList.add("open"));
+    document.getElementById("embedCloseBtn").addEventListener("click", () => embedModal.classList.remove("open"));
+    embedModal.addEventListener("click", (e) => { if (e.target === embedModal) embedModal.classList.remove("open"); });
 
     // Modal controls
     modalCloseBtn.addEventListener("click", closeDetailModal);
