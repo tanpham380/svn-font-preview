@@ -216,6 +216,54 @@
       color: var(--muted);
       font-size: 15px;
     }
+    .pagination-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .page-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .page-btn {
+      min-width: 36px;
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .page-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .page-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0f172a;
+    }
+    .page-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .page-size-select {
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
 
     /* dafont.vn-style Detail Modal */
     .modal-backdrop {
@@ -353,8 +401,10 @@
   </header>
 
   <main class="container">
+    <div class="pagination-bar" id="paginationTop"></div>
     <div class="grid" id="fontGrid"></div>
     <div class="empty" id="emptyState" style="display:none;">Không tìm thấy font phù hợp.</div>
+    <div class="pagination-bar" id="paginationBottom"></div>
   </main>
 
   <div class="modal-backdrop" id="embedModal">
@@ -477,17 +527,13 @@
 
     let allFonts = [];
     let currentExt = "ALL";
+    let currentPage = 1;
+    let pageSize = 24;
+    let renderToken = 0;
     let activeModalFont = null;
     const loadedFonts = new Map();
-
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const card = entry.target;
-        observer.unobserve(card);
-        loadCardFont(card);
-      }
-    }, { rootMargin: "450px 0px" });
+    const paginationTop = document.getElementById("paginationTop");
+    const paginationBottom = document.getElementById("paginationBottom");
 
     async function ensureFontLoaded(fontObj) {
       if (loadedFonts.has(fontObj.file)) {
@@ -502,18 +548,25 @@
       return family;
     }
 
-    async function loadCardFont(card) {
-      const idx = Number(card.dataset.idx);
-      const fontObj = allFonts[idx];
-      const previewEl = card.querySelector(".preview-text");
-      try {
-        const family = await ensureFontLoaded(fontObj);
-        previewEl.style.fontFamily = `"${family}", sans-serif`;
-      } catch (err) {
-        console.warn("Failed to load font:", fontObj.file, err);
-      } finally {
-        previewEl.classList.remove("loading");
+    async function loadPageFonts(tasks, token) {
+      const concurrency = 4;
+      let cursor = 0;
+      async function worker() {
+        while (cursor < tasks.length) {
+          if (token !== renderToken) return;
+          const { fontObj, previewEl } = tasks[cursor++];
+          try {
+            const family = await ensureFontLoaded(fontObj);
+            if (token !== renderToken) return;
+            previewEl.style.fontFamily = `"${family}", sans-serif`;
+          } catch (err) {
+            console.warn("Failed to load font:", fontObj.file, err);
+          } finally {
+            previewEl.classList.remove("loading");
+          }
+        }
       }
+      await Promise.all(Array.from({ length: Math.min(concurrency, tasks.length) }, worker));
     }
 
     async function openDetailModal(fontObj) {
@@ -560,7 +613,89 @@
       history.replaceState(null, "", window.location.pathname);
     }
 
+    function buildPaginationBar(container, totalItems, totalPages) {
+      container.innerHTML = "";
+      if (totalItems === 0) return;
+
+      const info = document.createElement("div");
+      info.className = "hint";
+      const startIdx = (currentPage - 1) * pageSize + 1;
+      const endIdx = Math.min(currentPage * pageSize, totalItems);
+      info.textContent = `Hiển thị ${startIdx}–${endIdx} / ${totalItems} font (Trang ${currentPage}/${totalPages})`;
+
+      const right = document.createElement("div");
+      right.style.cssText = "display:flex;flex-wrap:wrap;align-items:center;gap:10px;";
+
+      const sizeSel = document.createElement("select");
+      sizeSel.className = "page-size-select";
+      [12, 24, 48, 96].forEach((n) => {
+        const opt = document.createElement("option");
+        opt.value = n;
+        opt.textContent = `${n} / trang`;
+        if (n === pageSize) opt.selected = true;
+        sizeSel.appendChild(opt);
+      });
+      sizeSel.addEventListener("change", () => {
+        pageSize = Number(sizeSel.value);
+        currentPage = 1;
+        render();
+      });
+
+      const btns = document.createElement("div");
+      btns.className = "page-buttons";
+
+      const goTo = (p) => {
+        currentPage = p;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+
+      const prevBtn = document.createElement("button");
+      prevBtn.className = "page-btn";
+      prevBtn.textContent = "« Trước";
+      prevBtn.disabled = currentPage <= 1;
+      prevBtn.addEventListener("click", () => goTo(currentPage - 1));
+      btns.appendChild(prevBtn);
+
+      const pages = [];
+      for (let p = 1; p <= totalPages; p++) {
+        if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 2) {
+          pages.push(p);
+        } else if (pages[pages.length - 1] !== "...") {
+          pages.push("...");
+        }
+      }
+      for (const p of pages) {
+        if (p === "...") {
+          const span = document.createElement("span");
+          span.className = "hint";
+          span.textContent = "...";
+          span.style.padding = "0 4px";
+          btns.appendChild(span);
+        } else {
+          const b = document.createElement("button");
+          b.className = "page-btn" + (p === currentPage ? " active" : "");
+          b.textContent = p;
+          b.addEventListener("click", () => goTo(p));
+          btns.appendChild(b);
+        }
+      }
+
+      const nextBtn = document.createElement("button");
+      nextBtn.className = "page-btn";
+      nextBtn.textContent = "Sau »";
+      nextBtn.disabled = currentPage >= totalPages;
+      nextBtn.addEventListener("click", () => goTo(currentPage + 1));
+      btns.appendChild(nextBtn);
+
+      right.appendChild(sizeSel);
+      right.appendChild(btns);
+      container.appendChild(info);
+      container.appendChild(right);
+    }
+
     function render() {
+      const token = ++renderToken;
       const q = searchInput.value.trim().toLowerCase();
       const text = sampleInput.value || "Hướng Nghiệp Á Âu 0123456789";
       const size = sizeRange.value + "px";
@@ -573,8 +708,13 @@
           return true;
         });
 
+      const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+
       countBadge.textContent = `${filtered.length} / ${allFonts.length} fonts`;
       grid.innerHTML = "";
+      buildPaginationBar(paginationTop, filtered.length, totalPages);
+      buildPaginationBar(paginationBottom, filtered.length, totalPages);
 
       if (filtered.length === 0) {
         emptyState.style.display = "block";
@@ -582,8 +722,12 @@
       }
       emptyState.style.display = "none";
 
+      const start = (currentPage - 1) * pageSize;
+      const pageItems = filtered.slice(start, start + pageSize);
+      const loadTasks = [];
+
       const frag = document.createDocumentFragment();
-      for (const f of filtered) {
+      for (const f of pageItems) {
         const card = document.createElement("div");
         card.className = "card";
         card.dataset.idx = f.idx;
@@ -603,7 +747,8 @@
             <a class="btn" href="fonts/${encodeURIComponent(f.file)}" download="${f.file}">Tải về</a>
           </div>
         `;
-        card.querySelector(".preview-text").textContent = text;
+        const previewEl = card.querySelector(".preview-text");
+        previewEl.textContent = text;
         card.querySelector(".font-title").addEventListener("click", () => openDetailModal(f));
         card.querySelector(".detail-btn").addEventListener("click", () => openDetailModal(f));
         card.querySelector(".copy-btn").addEventListener("click", async (e) => {
@@ -612,9 +757,10 @@
           setTimeout(() => (e.target.textContent = "Copy tên"), 1200);
         });
         frag.appendChild(card);
-        observer.observe(card);
+        loadTasks.push({ fontObj: f, previewEl });
       }
       grid.appendChild(frag);
+      loadPageFonts(loadTasks, token);
     }
 
     sampleInput.addEventListener("input", () => {
@@ -628,12 +774,16 @@
       document.querySelectorAll(".preview-text").forEach((el) => (el.style.fontSize = px));
     });
 
-    searchInput.addEventListener("input", render);
+    searchInput.addEventListener("input", () => {
+      currentPage = 1;
+      render();
+    });
     filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         filterBtns.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         currentExt = btn.dataset.ext;
+        currentPage = 1;
         render();
       });
     });
