@@ -1,5 +1,11 @@
 [
   {
+    "name": "SVN-A Love Of Thunder",
+    "file": "SVN-A Love Of Thunder.ttf",
+    "ext": "TTF",
+    "sizeKb": 580.2
+  },
+  {
     "name": "SVN-Aaron Script",
     "file": "SVN-Aaron Script.otf",
     "ext": "OTF",
@@ -10,6 +16,18 @@
     "file": "SVN-Abril Fatface.ttf",
     "ext": "TTF",
     "sizeKb": 153.9
+  },
+  {
+    "name": "SVN-Acherus Italic",
+    "file": "SVN-Acherus Italic.otf",
+    "ext": "OTF",
+    "sizeKb": 44.0
+  },
+  {
+    "name": "SVN-Acherus Regular",
+    "file": "SVN-Acherus Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 37.1
   },
   {
     "name": "SVN-Adam Gorry",
@@ -108,6 +126,12 @@
     "sizeKb": 110.6
   },
   {
+    "name": "SVN-Aller Regular",
+    "file": "SVN-Aller Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 77.0
+  },
+  {
     "name": "SVN-Amethyst Dingbats",
     "file": "SVN-Amethyst Dingbats.otf",
     "ext": "OTF",
@@ -132,6 +156,30 @@
     "sizeKb": 109.3
   },
   {
+    "name": "SVN-Amsi Cond Italic",
+    "file": "SVN-Amsi Cond Italic.ttf",
+    "ext": "TTF",
+    "sizeKb": 266.4
+  },
+  {
+    "name": "SVN-Amsi Cond Regular",
+    "file": "SVN-Amsi Cond Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 233.0
+  },
+  {
+    "name": "SVN-Amsi Narw Bold",
+    "file": "SVN-Amsi Narw Bold.ttf",
+    "ext": "TTF",
+    "sizeKb": 214.9
+  },
+  {
+    "name": "SVN-Amsi Narw Light",
+    "file": "SVN-Amsi Narw Light.ttf",
+    "ext": "TTF",
+    "sizeKb": 218.3
+  },
+  {
     "name": "SVN-Anastasia",
     "file": "SVN-Anastasia.ttf",
     "ext": "TTF",
@@ -142,6 +190,12 @@
     "file": "SVN-Androgyne.ttf",
     "ext": "TTF",
     "sizeKb": 140.5
+  },
+  {
+    "name": "SVN-Angellife",
+    "file": "SVN-Angellife.ttf",
+    "ext": "TTF",
+    "sizeKb": 197.9
   },
   {
     "name": "SVN-Angely Extras",
@@ -160,6 +214,12 @@
     "file": "SVN-Angely.ttf",
     "ext": "TTF",
     "sizeKb": 301.2
+  },
+  {
+    "name": "SVN-Anthem",
+    "file": "SVN-Anthem.otf",
+    "ext": "OTF",
+    "sizeKb": 126.3
   },
   {
     "name": "SVN-Apple",
@@ -196,6 +256,12 @@
     "file": "SVN-Aptima.ttf",
     "ext": "TTF",
     "sizeKb": 82.1
+  },
+  {
+    "name": "SVN-Arch Regular",
+    "file": "SVN-Arch Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 180.4
   },
   {
     "name": "SVN-Archaic 1897",
@@ -276,10 +342,40 @@
     "sizeKb": 67.1
   },
   {
+    "name": "SVN-Aslang Barry",
+    "file": "SVN-Aslang Barry.otf",
+    "ext": "OTF",
+    "sizeKb": 65.6
+  },
+  {
+    "name": "SVN-Astronout",
+    "file": "SVN-Astronout.otf",
+    "ext": "OTF",
+    "sizeKb": 45.0
+  },
+  {
     "name": "SVN-Athena",
     "file": "SVN-Athena.ttf",
     "ext": "TTF",
     "sizeKb": 93.1
+  },
+  {
+    "name": "SVN-Avaline Script Catchwords",
+    "file": "SVN-Avaline Script Catchwords.ttf",
+    "ext": "TTF",
+    "sizeKb": 179.1
+  },
+  {
+    "name": "SVN-Avaline Script Ornaments",
+    "file": "SVN-Avaline Script Ornaments.ttf",
+    "ext": "TTF",
+    "sizeKb": 562.5
+  },
+  {
+    "name": "SVN-Avaline Script",
+    "file": "SVN-Avaline Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 1287.4
   },
   {
     "name": "SVN-Avengeance",
@@ -312,6 +408,24 @@
     "sizeKb": 70.5
   },
   {
+    "name": "SVN-AZ Cupcakes",
+    "file": "SVN-AZ Cupcakes.otf",
+    "ext": "OTF",
+    "sizeKb": 53.6
+  },
+  {
+    "name": "SVN-Bali Script",
+    "file": "SVN-Bali Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 558.4
+  },
+  {
+    "name": "SVN-Balladeer Light",
+    "file": "SVN-Balladeer Light.ttf",
+    "ext": "TTF",
+    "sizeKb": 375.5
+  },
+  {
     "name": "SVN-Ballarea Typeface",
     "file": "SVN-Ballarea Typeface.otf",
     "ext": "OTF",
@@ -322,6 +436,12 @@
     "file": "SVN-Banana Chip Muffins.otf",
     "ext": "OTF",
     "sizeKb": 35.5
+  },
+  {
+    "name": "SVN-Bango",
+    "file": "SVN-Bango.otf",
+    "ext": "OTF",
+    "sizeKb": 29.1
   },
   {
     "name": "SVN-Bariol Italic",
@@ -348,6 +468,18 @@
     "sizeKb": 139.6
   },
   {
+    "name": "SVN-Beast",
+    "file": "SVN-Beast.ttf",
+    "ext": "TTF",
+    "sizeKb": 64.4
+  },
+  {
+    "name": "SVN-Beauty Atok Script",
+    "file": "SVN-Beauty Atok Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 275.9
+  },
+  {
     "name": "SVN-Bellico",
     "file": "SVN-Bellico.otf",
     "ext": "OTF",
@@ -372,10 +504,22 @@
     "sizeKb": 140.7
   },
   {
+    "name": "SVN-Billo",
+    "file": "SVN-Billo.ttf",
+    "ext": "TTF",
+    "sizeKb": 79.1
+  },
+  {
     "name": "SVN-Billy Bold",
     "file": "SVN-Billy Bold.ttf",
     "ext": "TTF",
     "sizeKb": 110.7
+  },
+  {
+    "name": "SVN-Bio Sans Regular",
+    "file": "SVN-Bio Sans Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 139.0
   },
   {
     "name": "SVN-Bira",
@@ -450,10 +594,40 @@
     "sizeKb": 100.4
   },
   {
+    "name": "SVN-Bradley Hand",
+    "file": "SVN-Bradley Hand.ttf",
+    "ext": "TTF",
+    "sizeKb": 201.6
+  },
+  {
     "name": "SVN-Braley Hand",
     "file": "SVN-Braley Hand.ttf",
     "ext": "TTF",
     "sizeKb": 199.3
+  },
+  {
+    "name": "SVN-Bree Regular",
+    "file": "SVN-Bree Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 303.9
+  },
+  {
+    "name": "SVN-Brother 1816 Italic",
+    "file": "SVN-Brother 1816 Italic.otf",
+    "ext": "OTF",
+    "sizeKb": 81.0
+  },
+  {
+    "name": "SVN-Brother 1816 Regular",
+    "file": "SVN-Brother 1816 Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 85.7
+  },
+  {
+    "name": "SVN-Brunette",
+    "file": "SVN-Brunette.otf",
+    "ext": "OTF",
+    "sizeKb": 122.3
   },
   {
     "name": "SVN-Bruselo Script Ornaments",
@@ -478,6 +652,42 @@
     "file": "SVN-Cafe Lounge 19.ttf",
     "ext": "TTF",
     "sizeKb": 80.4
+  },
+  {
+    "name": "SVN-Calama",
+    "file": "SVN-Calama.otf",
+    "ext": "OTF",
+    "sizeKb": 62.9
+  },
+  {
+    "name": "SVN-Calling Code Bold Italic",
+    "file": "SVN-Calling Code Bold Italic.otf",
+    "ext": "OTF",
+    "sizeKb": 40.7
+  },
+  {
+    "name": "SVN-Calling Code Bold",
+    "file": "SVN-Calling Code Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 39.4
+  },
+  {
+    "name": "SVN-Calling Code Italic",
+    "file": "SVN-Calling Code Italic.otf",
+    "ext": "OTF",
+    "sizeKb": 39.8
+  },
+  {
+    "name": "SVN-Calling Code Regular",
+    "file": "SVN-Calling Code Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 38.4
+  },
+  {
+    "name": "SVN-Candy Script",
+    "file": "SVN-Candy Script.otf",
+    "ext": "OTF",
+    "sizeKb": 118.3
   },
   {
     "name": "SVN-Caprica Script",
@@ -546,6 +756,12 @@
     "sizeKb": 105.5
   },
   {
+    "name": "SVN-Cintra",
+    "file": "SVN-Cintra.otf",
+    "ext": "OTF",
+    "sizeKb": 29.1
+  },
+  {
     "name": "SVN-Clementine",
     "file": "SVN-Clementine.ttf",
     "ext": "TTF",
@@ -600,6 +816,18 @@
     "sizeKb": 45.4
   },
   {
+    "name": "SVN-D Sari Regular",
+    "file": "SVN-D Sari Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 62.6
+  },
+  {
+    "name": "SVN-Daisy",
+    "file": "SVN-Daisy.otf",
+    "ext": "OTF",
+    "sizeKb": 42.8
+  },
+  {
     "name": "SVN-Dancing script",
     "file": "SVN-Dancing script.ttf",
     "ext": "TTF",
@@ -610,6 +838,18 @@
     "file": "SVN-Darleston.otf",
     "ext": "OTF",
     "sizeKb": 34.9
+  },
+  {
+    "name": "SVN-Days",
+    "file": "SVN-Days.otf",
+    "ext": "OTF",
+    "sizeKb": 45.4
+  },
+  {
+    "name": "SVN-Deadhead Script",
+    "file": "SVN-Deadhead Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 305.0
   },
   {
     "name": "SVN-Desire",
@@ -648,6 +888,12 @@
     "sizeKb": 110.6
   },
   {
+    "name": "SVN-Egregio Script",
+    "file": "SVN-Egregio Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 301.2
+  },
+  {
     "name": "SVN-Elle NovaC Extra Light",
     "file": "SVN-Elle NovaC Extra Light.ttf",
     "ext": "TTF",
@@ -672,6 +918,12 @@
     "sizeKb": 75.7
   },
   {
+    "name": "SVN-Fadilla",
+    "file": "SVN-Fadilla.ttf",
+    "ext": "TTF",
+    "sizeKb": 234.2
+  },
+  {
     "name": "SVN-FFF Tusj",
     "file": "SVN-FFF Tusj.ttf",
     "ext": "TTF",
@@ -684,16 +936,46 @@
     "sizeKb": 176.6
   },
   {
+    "name": "SVN-Fjalla One",
+    "file": "SVN-Fjalla One.otf",
+    "ext": "OTF",
+    "sizeKb": 35.8
+  },
+  {
     "name": "SVN-Flamingo Script",
     "file": "SVN-Flamingo Script.otf",
     "ext": "OTF",
     "sizeKb": 191.4
   },
   {
+    "name": "SVN-Fourth Bold",
+    "file": "SVN-Fourth Bold.ttf",
+    "ext": "TTF",
+    "sizeKb": 318.3
+  },
+  {
+    "name": "SVN-Fourth Extras",
+    "file": "SVN-Fourth Extras.ttf",
+    "ext": "TTF",
+    "sizeKb": 29.8
+  },
+  {
+    "name": "SVN-Fourth Regular",
+    "file": "SVN-Fourth Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 389.2
+  },
+  {
     "name": "SVN-Franko",
     "file": "SVN-Franko.ttf",
     "ext": "TTF",
     "sizeKb": 71.9
+  },
+  {
+    "name": "SVN-Freestyle",
+    "file": "SVN-Freestyle.otf",
+    "ext": "OTF",
+    "sizeKb": 46.8
   },
   {
     "name": "SVN-Genica Pro",
@@ -738,10 +1020,34 @@
     "sizeKb": 86.1
   },
   {
+    "name": "SVN-Gotham Rounded Regular",
+    "file": "SVN-Gotham Rounded Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 241.7
+  },
+  {
+    "name": "SVN-Gretoon",
+    "file": "SVN-Gretoon.ttf",
+    "ext": "TTF",
+    "sizeKb": 150.6
+  },
+  {
     "name": "SVN-Grocery Rounded",
     "file": "SVN-Grocery Rounded.ttf",
     "ext": "TTF",
     "sizeKb": 139.1
+  },
+  {
+    "name": "SVN-Hand Gothic Bold",
+    "file": "SVN-Hand Gothic Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 101.7
+  },
+  {
+    "name": "SVN-Hand Gothic Regular",
+    "file": "SVN-Hand Gothic Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 101.0
   },
   {
     "name": "SVN-Haptic Script",
@@ -754,6 +1060,18 @@
     "file": "SVN-Harabaras.ttf",
     "ext": "TTF",
     "sizeKb": 64.5
+  },
+  {
+    "name": "SVN-Harman Script",
+    "file": "SVN-Harman Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 1104.9
+  },
+  {
+    "name": "SVN-Heathergreen",
+    "file": "SVN-Heathergreen.otf",
+    "ext": "OTF",
+    "sizeKb": 68.0
   },
   {
     "name": "SVN-Helga",
@@ -786,16 +1104,70 @@
     "sizeKb": 74.8
   },
   {
+    "name": "SVN-Helvetica Neue Bold Italic",
+    "file": "SVN-Helvetica Neue Bold Italic.ttf",
+    "ext": "TTF",
+    "sizeKb": 99.5
+  },
+  {
     "name": "SVN-Helvetica Neue Bold",
     "file": "SVN-Helvetica Neue Bold.ttf",
     "ext": "TTF",
     "sizeKb": 95.7
   },
   {
+    "name": "SVN-Helvetica Neue Heavy",
+    "file": "SVN-Helvetica Neue Heavy.ttf",
+    "ext": "TTF",
+    "sizeKb": 95.6
+  },
+  {
+    "name": "SVN-Helvetica Neue Italic",
+    "file": "SVN-Helvetica Neue Italic.ttf",
+    "ext": "TTF",
+    "sizeKb": 98.2
+  },
+  {
+    "name": "SVN-Helvetica Neue Light",
+    "file": "SVN-Helvetica Neue Light.ttf",
+    "ext": "TTF",
+    "sizeKb": 93.6
+  },
+  {
+    "name": "SVN-Helvetica Neue Regular",
+    "file": "SVN-Helvetica Neue Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 96.1
+  },
+  {
     "name": "SVN-Hemi Head",
     "file": "SVN-Hemi Head.ttf",
     "ext": "TTF",
     "sizeKb": 60.2
+  },
+  {
+    "name": "SVN-Heroe Pro Fleurons",
+    "file": "SVN-Heroe Pro Fleurons.otf",
+    "ext": "OTF",
+    "sizeKb": 14.1
+  },
+  {
+    "name": "SVN-Heroe Pro Inline",
+    "file": "SVN-Heroe Pro Inline.otf",
+    "ext": "OTF",
+    "sizeKb": 96.1
+  },
+  {
+    "name": "SVN-Heroe Pro Monoline",
+    "file": "SVN-Heroe Pro Monoline.otf",
+    "ext": "OTF",
+    "sizeKb": 84.5
+  },
+  {
+    "name": "SVN-Heroe Pro",
+    "file": "SVN-Heroe Pro.otf",
+    "ext": "OTF",
+    "sizeKb": 71.0
   },
   {
     "name": "SVN-Hiro Misake",
@@ -810,6 +1182,12 @@
     "sizeKb": 103.8
   },
   {
+    "name": "SVN-Holidays",
+    "file": "SVN-Holidays.ttf",
+    "ext": "TTF",
+    "sizeKb": 92.5
+  },
+  {
     "name": "SVN-Hollie Script Pro",
     "file": "SVN-Hollie Script Pro.ttf",
     "ext": "TTF",
@@ -822,16 +1200,46 @@
     "sizeKb": 172.7
   },
   {
+    "name": "SVN-Indie",
+    "file": "SVN-Indie.ttf",
+    "ext": "TTF",
+    "sizeKb": 310.2
+  },
+  {
     "name": "SVN-Internation",
     "file": "SVN-Internation.ttf",
     "ext": "TTF",
     "sizeKb": 78.4
   },
   {
+    "name": "SVN-Justice League",
+    "file": "SVN-Justice League.otf",
+    "ext": "OTF",
+    "sizeKb": 29.8
+  },
+  {
     "name": "SVN-Kashima Brush",
     "file": "SVN-Kashima Brush.otf",
     "ext": "OTF",
     "sizeKb": 247.6
+  },
+  {
+    "name": "SVN-Kelson Sans Bold",
+    "file": "SVN-Kelson Sans Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 72.7
+  },
+  {
+    "name": "SVN-Kelson Sans Light",
+    "file": "SVN-Kelson Sans Light.otf",
+    "ext": "OTF",
+    "sizeKb": 59.4
+  },
+  {
+    "name": "SVN-Kelson Sans Regular",
+    "file": "SVN-Kelson Sans Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 75.9
   },
   {
     "name": "SVN-KG Ten Thousand Reasons",
@@ -846,10 +1254,22 @@
     "sizeKb": 62.8
   },
   {
+    "name": "SVN-Kitten",
+    "file": "SVN-Kitten.otf",
+    "ext": "OTF",
+    "sizeKb": 60.4
+  },
+  {
     "name": "SVN-Kontras",
     "file": "SVN-Kontras.otf",
     "ext": "OTF",
     "sizeKb": 75.7
+  },
+  {
+    "name": "SVN-Larch Shaded",
+    "file": "SVN-Larch Shaded.otf",
+    "ext": "OTF",
+    "sizeKb": 32.8
   },
   {
     "name": "SVN-Linux Libertine bold italic",
@@ -880,6 +1300,12 @@
     "file": "SVN-Lobster.ttf",
     "ext": "TTF",
     "sizeKb": 102.3
+  },
+  {
+    "name": "SVN-Madre Script",
+    "file": "SVN-Madre Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 355.8
   },
   {
     "name": "SVN-Manus",
@@ -918,10 +1344,64 @@
     "sizeKb": 181.5
   },
   {
+    "name": "SVN-Mercury Script Bold",
+    "file": "SVN-Mercury Script Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 104.9
+  },
+  {
+    "name": "SVN-Mercury Script Light",
+    "file": "SVN-Mercury Script Light.otf",
+    "ext": "OTF",
+    "sizeKb": 97.5
+  },
+  {
+    "name": "SVN-Mercury Script Ornaments Bold",
+    "file": "SVN-Mercury Script Ornaments Bold.ttf",
+    "ext": "TTF",
+    "sizeKb": 66.6
+  },
+  {
+    "name": "SVN-Mercury Script Ornaments Light",
+    "file": "SVN-Mercury Script Ornaments Light.ttf",
+    "ext": "TTF",
+    "sizeKb": 64.8
+  },
+  {
+    "name": "SVN-Mercury Script Ornaments Regular",
+    "file": "SVN-Mercury Script Ornaments Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 65.4
+  },
+  {
+    "name": "SVN-Mercury Script Regular",
+    "file": "SVN-Mercury Script Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 101.5
+  },
+  {
+    "name": "SVN-Merge Bold",
+    "file": "SVN-Merge Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 107.5
+  },
+  {
+    "name": "SVN-Merge Regular",
+    "file": "SVN-Merge Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 77.0
+  },
+  {
     "name": "SVN-Mightiest",
     "file": "SVN-Mightiest.otf",
     "ext": "OTF",
     "sizeKb": 22.9
+  },
+  {
+    "name": "SVN-Mikado Regular",
+    "file": "SVN-Mikado Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 355.5
   },
   {
     "name": "SVN-Miller Banner Italic",
@@ -946,6 +1426,24 @@
     "file": "SVN-Monday.otf",
     "ext": "OTF",
     "sizeKb": 134.6
+  },
+  {
+    "name": "SVN-Moon Star",
+    "file": "SVN-Moon Star.ttf",
+    "ext": "TTF",
+    "sizeKb": 173.8
+  },
+  {
+    "name": "SVN-MORVA Ornaments",
+    "file": "SVN-MORVA Ornaments.ttf",
+    "ext": "TTF",
+    "sizeKb": 41.6
+  },
+  {
+    "name": "SVN-MORVA",
+    "file": "SVN-MORVA.ttf",
+    "ext": "TTF",
+    "sizeKb": 251.6
   },
   {
     "name": "SVN-Motion Picture",
@@ -976,6 +1474,18 @@
     "file": "SVN-Neusa.ttf",
     "ext": "TTF",
     "sizeKb": 134.8
+  },
+  {
+    "name": "SVN-Neutraface 2",
+    "file": "SVN-Neutraface 2.otf",
+    "ext": "OTF",
+    "sizeKb": 70.5
+  },
+  {
+    "name": "SVN-New Athletic M54",
+    "file": "SVN-New Athletic M54.ttf",
+    "ext": "TTF",
+    "sizeKb": 60.8
   },
   {
     "name": "SVN-Newton",
@@ -1026,6 +1536,24 @@
     "sizeKb": 69.9
   },
   {
+    "name": "SVN-Nexa Rust Sans Black",
+    "file": "SVN-Nexa Rust Sans Black.ttf",
+    "ext": "TTF",
+    "sizeKb": 236.1
+  },
+  {
+    "name": "SVN-Nexa Rust Script",
+    "file": "SVN-Nexa Rust Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 253.8
+  },
+  {
+    "name": "SVN-Nexa Rust Slab Black Shadow",
+    "file": "SVN-Nexa Rust Slab Black Shadow.ttf",
+    "ext": "TTF",
+    "sizeKb": 1032.5
+  },
+  {
     "name": "SVN-Nickainley Script",
     "file": "SVN-Nickainley Script.otf",
     "ext": "OTF",
@@ -1036,6 +1564,12 @@
     "file": "SVN-Nickel.ttf",
     "ext": "TTF",
     "sizeKb": 154.5
+  },
+  {
+    "name": "SVN-Nothing",
+    "file": "SVN-Nothing.otf",
+    "ext": "OTF",
+    "sizeKb": 152.6
   },
   {
     "name": "SVN-Novelia",
@@ -1050,6 +1584,18 @@
     "sizeKb": 84.2
   },
   {
+    "name": "SVN-Oscine",
+    "file": "SVN-Oscine.otf",
+    "ext": "OTF",
+    "sizeKb": 154.8
+  },
+  {
+    "name": "SVN-OscineBold",
+    "file": "SVN-OscineBold.otf",
+    "ext": "OTF",
+    "sizeKb": 150.7
+  },
+  {
     "name": "SVN-Paris Pro",
     "file": "SVN-Paris Pro.otf",
     "ext": "OTF",
@@ -1060,6 +1606,30 @@
     "file": "SVN-Passion.otf",
     "ext": "OTF",
     "sizeKb": 8.7
+  },
+  {
+    "name": "SVN-PF Din Text Pro Compressed Regular",
+    "file": "SVN-PF Din Text Pro Compressed Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 340.1
+  },
+  {
+    "name": "SVN-PF Din Text Pro Condensed Regular",
+    "file": "SVN-PF Din Text Pro Condensed Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 342.7
+  },
+  {
+    "name": "SVN-PF Din Text Pro Regular",
+    "file": "SVN-PF Din Text Pro Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 348.9
+  },
+  {
+    "name": "SVN-Poky's",
+    "file": "SVN-Poky's.ttf",
+    "ext": "TTF",
+    "sizeKb": 109.2
   },
   {
     "name": "SVN-Poky_s",
@@ -1080,6 +1650,18 @@
     "sizeKb": 741.5
   },
   {
+    "name": "SVN-Product Sans Bold",
+    "file": "SVN-Product Sans Bold.otf",
+    "ext": "OTF",
+    "sizeKb": 60.5
+  },
+  {
+    "name": "SVN-Product Sans Regular",
+    "file": "SVN-Product Sans Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 61.9
+  },
+  {
     "name": "SVN-Pyes Pa Headline",
     "file": "SVN-Pyes Pa Headline.otf",
     "ext": "OTF",
@@ -1096,6 +1678,12 @@
     "file": "SVN-Redressed.ttf",
     "ext": "TTF",
     "sizeKb": 92.5
+  },
+  {
+    "name": "SVN-Reklame Script",
+    "file": "SVN-Reklame Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 297.7
   },
   {
     "name": "SVN-Reliant",
@@ -1146,6 +1734,12 @@
     "sizeKb": 102.2
   },
   {
+    "name": "SVN-Rio 2016",
+    "file": "SVN-Rio 2016.otf",
+    "ext": "OTF",
+    "sizeKb": 84.7
+  },
+  {
     "name": "SVN-Rocker",
     "file": "SVN-Rocker.ttf",
     "ext": "TTF",
@@ -1158,10 +1752,22 @@
     "sizeKb": 572.1
   },
   {
+    "name": "SVN-Roselina Script",
+    "file": "SVN-Roselina Script.otf",
+    "ext": "OTF",
+    "sizeKb": 65.1
+  },
+  {
     "name": "SVN-Rosellinda Alyamore",
     "file": "SVN-Rosellinda Alyamore.otf",
     "ext": "OTF",
     "sizeKb": 76.2
+  },
+  {
+    "name": "SVN-Rounded",
+    "file": "SVN-Rounded.ttf",
+    "ext": "TTF",
+    "sizeKb": 53.4
   },
   {
     "name": "SVN-Russell",
@@ -1176,10 +1782,40 @@
     "sizeKb": 86.1
   },
   {
+    "name": "SVN-Safina Script",
+    "file": "SVN-Safina Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 280.7
+  },
+  {
     "name": "SVN-Saint Monica",
     "file": "SVN-Saint Monica.otf",
     "ext": "OTF",
     "sizeKb": 44.5
+  },
+  {
+    "name": "SVN-Saldina",
+    "file": "SVN-Saldina.ttf",
+    "ext": "TTF",
+    "sizeKb": 230.8
+  },
+  {
+    "name": "SVN-Sansation",
+    "file": "SVN-Sansation.ttf",
+    "ext": "TTF",
+    "sizeKb": 59.6
+  },
+  {
+    "name": "SVN-Santis",
+    "file": "SVN-Santis.ttf",
+    "ext": "TTF",
+    "sizeKb": 1059.8
+  },
+  {
+    "name": "SVN-Sari Regular",
+    "file": "SVN-Sari Regular.otf",
+    "ext": "OTF",
+    "sizeKb": 45.6
   },
   {
     "name": "SVN-Sarifa",
@@ -1272,10 +1908,46 @@
     "sizeKb": 216.8
   },
   {
+    "name": "SVN-Showcase Ornaments",
+    "file": "SVN-Showcase Ornaments.ttf",
+    "ext": "TTF",
+    "sizeKb": 75.1
+  },
+  {
+    "name": "SVN-Showcase Sans",
+    "file": "SVN-Showcase Sans.ttf",
+    "ext": "TTF",
+    "sizeKb": 183.2
+  },
+  {
+    "name": "SVN-Showcase Script",
+    "file": "SVN-Showcase Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 474.5
+  },
+  {
+    "name": "SVN-Showcase Slab",
+    "file": "SVN-Showcase Slab.ttf",
+    "ext": "TTF",
+    "sizeKb": 217.8
+  },
+  {
+    "name": "SVN-Sign Painter House Script",
+    "file": "SVN-Sign Painter House Script.otf",
+    "ext": "OTF",
+    "sizeKb": 107.9
+  },
+  {
     "name": "SVN-Sigokae",
     "file": "SVN-Sigokae.otf",
     "ext": "OTF",
     "sizeKb": 55.7
+  },
+  {
+    "name": "SVN-Skill",
+    "file": "SVN-Skill.ttf",
+    "ext": "TTF",
+    "sizeKb": 512.7
   },
   {
     "name": "SVN-Sliced",
@@ -1344,6 +2016,12 @@
     "sizeKb": 148.0
   },
   {
+    "name": "SVN-Suargie",
+    "file": "SVN-Suargie.ttf",
+    "ext": "TTF",
+    "sizeKb": 145.3
+  },
+  {
     "name": "SVN-Sunday",
     "file": "SVN-Sunday.ttf",
     "ext": "TTF",
@@ -1372,6 +2050,12 @@
     "file": "SVN-Tamarindo.otf",
     "ext": "OTF",
     "sizeKb": 68.9
+  },
+  {
+    "name": "SVN-Teaters",
+    "file": "SVN-Teaters.otf",
+    "ext": "OTF",
+    "sizeKb": 48.4
   },
   {
     "name": "SVN-The Carpenter Bold",
@@ -1410,16 +2094,34 @@
     "sizeKb": 30.5
   },
   {
+    "name": "SVN-The Voice Heavy Italic",
+    "file": "SVN-The Voice Heavy Italic.ttf",
+    "ext": "TTF",
+    "sizeKb": 103.8
+  },
+  {
     "name": "SVN-The Voice Light",
     "file": "SVN-The Voice Light.otf",
     "ext": "OTF",
     "sizeKb": 22.4
   },
   {
+    "name": "SVN-The Voice Light",
+    "file": "SVN-The Voice Light.ttf",
+    "ext": "TTF",
+    "sizeKb": 71.7
+  },
+  {
     "name": "SVN-The Voice Regular",
     "file": "SVN-The Voice Regular.otf",
     "ext": "OTF",
     "sizeKb": 21.0
+  },
+  {
+    "name": "SVN-The Voice Regular",
+    "file": "SVN-The Voice Regular.ttf",
+    "ext": "TTF",
+    "sizeKb": 68.6
   },
   {
     "name": "SVN-Times New Roman 2 bold italic",
@@ -1488,10 +2190,34 @@
     "sizeKb": 76.8
   },
   {
+    "name": "SVN-TradeMark",
+    "file": "SVN-TradeMark.ttf",
+    "ext": "TTF",
+    "sizeKb": 240.9
+  },
+  {
     "name": "SVN-Transformer",
     "file": "SVN-Transformer.ttf",
     "ext": "TTF",
     "sizeKb": 69.1
+  },
+  {
+    "name": "SVN-Trebuchets",
+    "file": "SVN-Trebuchets.ttf",
+    "ext": "TTF",
+    "sizeKb": 66.4
+  },
+  {
+    "name": "SVN-Trench",
+    "file": "SVN-Trench.ttf",
+    "ext": "TTF",
+    "sizeKb": 118.7
+  },
+  {
+    "name": "SVN-Tungsten Book",
+    "file": "SVN-Tungsten Book.ttf",
+    "ext": "TTF",
+    "sizeKb": 175.8
   },
   {
     "name": "SVN-Unthrift",
@@ -1518,6 +2244,12 @@
     "sizeKb": 520.6
   },
   {
+    "name": "SVN-Vantom",
+    "file": "SVN-Vantom.otf",
+    "ext": "OTF",
+    "sizeKb": 32.5
+  },
+  {
     "name": "SVN-Velvetberries",
     "file": "SVN-Velvetberries.ttf",
     "ext": "TTF",
@@ -1528,6 +2260,12 @@
     "file": "SVN-Very Berry.ttf",
     "ext": "TTF",
     "sizeKb": 662.8
+  },
+  {
+    "name": "SVN-Victoria",
+    "file": "SVN-Victoria.ttf",
+    "ext": "TTF",
+    "sizeKb": 151.9
   },
   {
     "name": "SVN-Wallington",
@@ -1558,6 +2296,18 @@
     "file": "SVN-Whimsy.ttf",
     "ext": "TTF",
     "sizeKb": 66.4
+  },
+  {
+    "name": "SVN-Yahoo",
+    "file": "SVN-Yahoo.ttf",
+    "ext": "TTF",
+    "sizeKb": 62.5
+  },
+  {
+    "name": "SVN-Zailla Script",
+    "file": "SVN-Zailla Script.ttf",
+    "ext": "TTF",
+    "sizeKb": 185.7
   },
   {
     "name": "SVN-Zebra",
